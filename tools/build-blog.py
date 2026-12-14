@@ -26,6 +26,7 @@ Requires: markdown (pip install markdown)
 """
 import html
 import json
+import shutil
 import re
 import sys
 from datetime import datetime, timezone
@@ -350,6 +351,15 @@ def main():
             print(f"    {p['date']}  {p['title']}")
     elif upcoming:
         print(f"  --include-future: showing {len(upcoming)} unpublished post(s)")
+
+    # Remove generated directories for posts that are no longer due. Without
+    # this, a --include-future preview would leave future posts on disk and a
+    # later commit would publish them early.
+    live = {p["slug"] for p in posts}
+    for d in sorted((ROOT / "blog").iterdir()):
+        if d.is_dir() and d.name != "posts" and d.name not in live:
+            shutil.rmtree(d)
+            print(f"  removed {d.relative_to(ROOT)}  (not due yet)")
 
     for p in posts:
         print(f"  post    {write_post(p).relative_to(ROOT)}  ({p['words']} words, {p['minutes']} min)")
