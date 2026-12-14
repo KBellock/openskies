@@ -1,0 +1,47 @@
+name: Publish scheduled posts
+
+# Posts go live on the date in their front matter. This rebuilds once a day and
+# commits whatever has come due; if nothing has, the build is byte-identical and
+# nothing is committed.
+on:
+  schedule:
+    # 14:00 UTC — 07:00 in Colorado (MST), 08:00 during daylight saving.
+    # GitHub's scheduler is best-effort and can run late under load.
+    - cron: "0 14 * * *"
+  workflow_dispatch:        # lets you trigger it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-posts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet markdown==3.8
+
+      - name: Build
+        run: python3 tools/build-blog.py
+
+      - name: Commit anything that came due
+        run: |
+          if git diff --quiet; then
+            echo "Nothing due today — no changes to commit."
+            exit 0
+          fi
+          echo "Changes detected:"
+          git diff --stat
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish scheduled post(s)"
+          git push

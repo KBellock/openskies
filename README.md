@@ -58,6 +58,26 @@ structured data, so it can be indexed and shared without further work.
 Requires `markdown` (`pip3 install markdown`); it is only needed to build, never
 to serve.
 
+### Scheduling posts
+
+A post goes live on its `date`. Anything dated in the future is held back, so
+you can write several at once and release them one per day:
+
+```bash
+python3 tools/build-blog.py                   # build what is due
+python3 tools/build-blog.py --include-future  # preview scheduled posts locally
+```
+
+`.github/workflows/publish-posts.yml` runs the build daily at 14:00 UTC and
+commits whatever has come due. Dates are compared in UTC. If nothing is due the
+build is byte-identical and nothing is committed, so the history stays clean.
+
+Trigger it by hand any time from the repo's **Actions** tab → *Publish scheduled
+posts* → *Run workflow*.
+
+GitHub's scheduler is best-effort: a run can start late when the service is
+busy, so treat the time as approximate rather than exact.
+
 ## Local preview
 
 ```bash

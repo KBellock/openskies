@@ -12,7 +12,16 @@ Posts are Markdown with a front-matter block:
     image: /assets/og-banner.png # optional
     ---
 
-Run from anywhere:  python3 tools/build-blog.py
+Scheduling
+----------
+A post goes live on its `date`. Anything dated in the future is held back, so
+several posts can be written at once and released one per day. A GitHub Action
+(.github/workflows/publish-posts.yml) rebuilds daily and commits whatever has
+come due.
+
+    python3 tools/build-blog.py                   # publish what is due
+    python3 tools/build-blog.py --include-future  # preview scheduled posts too
+
 Requires: markdown (pip install markdown)
 """
 import html
@@ -262,7 +271,13 @@ def write_index(posts):
 
 
 def write_feed(posts):
-    now = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    # Derived from the newest post, not the clock, so rebuilding without new
+    # content produces an identical file and the scheduled job has nothing to
+    # commit.
+    if posts:
+        now = datetime.strptime(posts[0]["date"], "%Y-%m-%d").strftime("%a, %d %b %Y 00:00:00 +0000")
+    else:
+        now = "Thu, 01 Jan 1970 00:00:00 +0000"
     items = ""
     for p in posts:
         pub = datetime.strptime(p["date"], "%Y-%m-%d").strftime("%a, %d %b %Y 00:00:00 +0000")
@@ -316,9 +331,25 @@ def write_sitemap(posts):
 
 
 def main():
+    include_future = "--include-future" in sys.argv
+
     files = sorted(POSTS.glob("*.md"))
-    posts = [parse_post(f) for f in files]
-    posts.sort(key=lambda p: p["date"], reverse=True)
+    everything = [parse_post(f) for f in files]
+    everything.sort(key=lambda p: p["date"], reverse=True)
+
+    # A post goes live on its own date. Anything dated ahead of today is held
+    # back, so posts can be written in a batch and released one at a time.
+    # Dates are compared in UTC, which is what the scheduled build runs on.
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    posts    = [p for p in everything if p["date"] <= today or include_future]
+    upcoming = [p for p in everything if p["date"] > today]
+
+    if upcoming and not include_future:
+        print(f"  held back ({len(upcoming)} scheduled):")
+        for p in upcoming:
+            print(f"    {p['date']}  {p['title']}")
+    elif upcoming:
+        print(f"  --include-future: showing {len(upcoming)} unpublished post(s)")
 
     for p in posts:
         print(f"  post    {write_post(p).relative_to(ROOT)}  ({p['words']} words, {p['minutes']} min)")
