@@ -17,6 +17,47 @@ repo links to it (`PRIVACY_URL` in `lib/premium/config.ts`) and its `PRIVACY.md`
 is only a pointer here, so edit the policy in this file and bump the
 "Last updated" date when you do. Nothing needs syncing on the app side.
 
+## Blog
+
+Posts are Markdown in `blog/posts/<slug>.md` with a front-matter block:
+
+```
+---
+title: Golden hour is not sixty minutes
+description: One sentence, used for search results and link previews.
+date: 2026-12-14
+updated: 2026-12-20          # optional
+tags: golden hour, planning  # optional
+image: /assets/og-banner.png # optional
+---
+
+Body in Markdown.
+```
+
+Then rebuild:
+
+```bash
+python3 tools/build-blog.py
+```
+
+That regenerates, from the posts alone:
+
+| Output | What it is |
+| --- | --- |
+| `blog/<slug>/index.html` | the post, at `/blog/<slug>/` |
+| `blog/index.html` | the post listing |
+| `feed.xml` | RSS feed |
+| `sitemap.xml` | **all** URLs, static pages included |
+
+Generated files are committed, so GitHub Pages still serves plain static HTML with
+no build step. Never hand-edit the generated files — the next build overwrites them.
+
+Each post gets a canonical URL, Open Graph and Twitter tags, and `BlogPosting`
+structured data, so it can be indexed and shared without further work.
+
+Requires `markdown` (`pip3 install markdown`); it is only needed to build, never
+to serve.
+
 ## Local preview
 
 ```bash

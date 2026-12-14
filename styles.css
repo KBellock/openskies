@@ -625,3 +625,77 @@ a:focus-visible, summary:focus-visible {
    image must render at 50 / 0.672 = 74.4px (83.3px against the 56px badge). */
 .badge-play img { height: 74.4px; width: auto; margin: -12px -4px; }
 .download .badge-play img { height: 83.3px; width: auto; margin: -14px -5px; }
+
+/* ---------- blog ---------- */
+
+.post-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; max-width: var(--readw); }
+
+.post-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+  transition: border-color 0.15s ease;
+}
+.post-card:hover { border-color: #33405a; }
+.post-card h2 { font-size: 1.3rem; margin: 6px 0 8px; }
+.post-card h2 a { color: var(--text); }
+.post-card h2 a:hover { color: var(--accent); text-decoration: none; }
+.post-card p:last-child { color: var(--muted); margin: 0; font-size: 0.95rem; }
+
+.post-meta {
+  color: var(--muted);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 0;
+}
+
+.post-kicker { margin: 0 0 14px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.page-head .post-meta { margin-top: 14px; }
+
+/* long-form post body — builds on .prose */
+.post-body { max-width: var(--readw); }
+.post-body h2 { margin-top: 2em; }
+.post-body h3 { margin-top: 1.6em; margin-bottom: 0.4em; color: var(--text); }
+.post-body p { color: #cdd7e3; }
+.post-body li { color: #cdd7e3; }
+.post-body img { max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--border); }
+.post-body figure { margin: 1.8em 0; }
+.post-body figcaption { color: var(--muted); font-size: 0.86rem; margin-top: 8px; }
+
+.post-body blockquote {
+  margin: 1.6em 0;
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+}
+.post-body blockquote p:last-child { margin-bottom: 0; }
+
+.post-body code {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 0.88em;
+}
+.post-body pre {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+  overflow-x: auto;
+}
+.post-body pre code { background: none; border: 0; padding: 0; font-size: 0.86rem; }
+
+.post-body table { width: 100%; border-collapse: collapse; margin: 1.6em 0; font-size: 0.94rem; }
+.post-body th, .post-body td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+.post-body th { color: var(--text); font-weight: 650; }
+.post-body td { color: var(--muted); }
+
+.post-body hr { border: 0; border-top: 1px solid var(--border); margin: 2.4em 0; }
+
+.post-foot { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border); }
+.post-tags { margin-bottom: 16px; }
+.post-tags li { font-size: 0.85rem; padding: 5px 12px; color: var(--muted); }

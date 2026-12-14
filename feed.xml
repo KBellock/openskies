@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Open Skies PhotoForecast — Blog</title>
+    <link>https://openskiesapp.com/blog/</link>
+    <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Field notes on light, weather and planning photographs.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 14 Dec 2026 16:14:00 +0000</lastBuildDate>
+    <item>
+      <title>Golden hour is not sixty minutes</title>
+      <link>https://openskiesapp.com/blog/hello-world/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/hello-world/</guid>
+      <description>Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
