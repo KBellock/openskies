@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Golden hour is not sixty minutes — Open Skies PhotoForecast</title>
-<meta name="description" content="Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year.">
+<meta name="description" content="Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year, and why Open Skies calculates it instead of guessing.">
 <link rel="canonical" href="https://openskiesapp.com/blog/hello-world/">
 <meta name="theme-color" content="#0a0d12">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Golden hour is not sixty minutes — Open Skies PhotoForecast">
-<meta property="og:description" content="Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year.">
+<meta property="og:description" content="Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year, and why Open Skies calculates it instead of guessing.">
 <meta property="og:url" content="https://openskiesapp.com/blog/hello-world/">
 <meta property="og:image" content="https://openskiesapp.com/assets/og-banner.png">
 <meta property="og:image:width" content="1200">
@@ -49,7 +49,7 @@
       <h1>Golden hour is not sixty minutes</h1>
       <p class="post-meta">
         <time datetime="2026-12-14">December 14, 2026</time>
-        · 1 min read
+        · 3 min read
       </p>
     </div>
   </div>
@@ -60,11 +60,22 @@
 <p>Most photography advice treats golden hour as the hour after sunrise and the
 hour before sunset. That is a useful rule of thumb and a poor description of
 what actually happens in the sky.</p>
-<p>Golden hour is a <strong>sun angle</strong>, not a duration. It runs roughly from the moment
-the sun sits six degrees below the horizon to the moment it reaches about six
-degrees above it. How long the sun takes to cross that band depends entirely on
-how steeply it is travelling — and that depends on where you are and what month
-it is.</p>
+<p>Golden hour is a <strong>sun angle</strong>, not a duration. The warm, directional light
+photographers are after appears when the sun sits in a narrow band close to the
+horizon. How long the sun takes to cross that band depends entirely on how
+steeply it is travelling — and that depends on where you are and what month it
+is.</p>
+<figure>
+  <img src="/assets/blog/longs-peak-raking-light.jpg"
+       alt="Longs Peak lit warm by a low sun while the forested ridge below it sits in deep shadow"
+       width="1600" height="1067" loading="lazy">
+  <figcaption>
+    The sun is only a few degrees up here. That is why it reaches the summit and
+    nothing else — the ridge in front is already in shadow. Rocky Mountain
+    National Park, Colorado.
+  </figcaption>
+</figure>
+
 <h2>Why the length changes</h2>
 <p>Near the equator the sun rises almost vertically. It crosses the golden-hour
 band quickly, and the warm light can be gone in little more than twenty minutes.</p>
@@ -78,13 +89,67 @@ stops being an hour in any meaningful sense.</p>
 <li><strong>The same clock time gives you different light in June than in December</strong>,
   even standing in the same spot.</li>
 </ul>
-<h2>What to plan around instead</h2>
+<h2>How Open Skies handles it</h2>
+<p>Open Skies does not work from sunset tables or fixed offsets. It calculates the
+sun&rsquo;s true altitude for your exact coordinates at each hour, then reads the
+light off that angle:</p>
+<table>
+<thead>
+<tr>
+<th>Sun altitude</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above 6°</td>
+<td>ordinary daylight</td>
+</tr>
+<tr>
+<td>−4° to 6°</td>
+<td><strong>golden hour</strong> — warm, low, directional</td>
+</tr>
+<tr>
+<td>−6° to −4°</td>
+<td>blue hour — even, cool twilight</td>
+</tr>
+<tr>
+<td>−6° to −18°</td>
+<td>night</td>
+</tr>
+<tr>
+<td>below −18°</td>
+<td>astronomical darkness</td>
+</tr>
+</tbody>
+</table>
+<p>Two details matter more than the table suggests.</p>
+<p><strong>The band is not symmetrical.</strong> Golden hour runs from 4° <em>below</em> the horizon to
+6° <em>above</em> it. The light is already worth shooting before the sun clears the
+horizon, and it stays good for a while afterwards — so a rule built around the
+moment of sunset is centred on the wrong point.</p>
+<p><strong>Light does not switch off at the edge.</strong> A sun at 12° is visibly warmer and
+more raking than a sun at 45°, but a strict band would score both as plain
+daylight. Open Skies ramps the quality between the top of golden hour and
+ordinary daylight instead, and the falloff is faster than linear, because light
+degrades quickly once the sun starts to climb. By about 32° it reads as ordinary
+daylight; past that the model starts counting the sun as actively harsh, which
+is why a midday landscape scores poorly and a midday street scene does not.</p>
+<figure>
+  <img src="/assets/blog/sunset-band-plains.jpg"
+       alt="A narrow orange band along the horizon beneath heavy blue cloud, the sun already set"
+       width="1600" height="1067" loading="lazy">
+  <figcaption>
+    A few degrees lower and the same evening becomes blue hour: the warm band
+    collapses to the horizon and the light overhead goes cool and even.
+  </figcaption>
+</figure>
+
+<h2>What to plan around</h2>
 <p>The useful question is not <em>when is sunset</em> but <em>when is the sun between those
-angles, here, today</em>. That is a calculation, not a rule, which is exactly why
-Open Skies works it out from your actual coordinates rather than applying a
-fixed offset.</p>
-<p>It also means the answer changes if you drive an hour north — which is the kind
-of thing worth knowing before you commit to a location.</p>
+angles, here, today</em>. That is a calculation, not a rule — which is why the
+answer changes if you drive an hour north, and why it is worth checking rather
+than assuming.</p>
       </article>
 
       <div class="read post-foot">
@@ -102,7 +167,7 @@ of thing worth knowing before you commit to a location.</p>
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Golden hour is not sixty minutes",
-  "description": "Golden hour is defined by the sun's angle, not the clock — which is why its length changes with your latitude and the time of year.",
+  "description": "Golden hour is defined by the sun's angle, not the clock — which is why its length changes with your latitude and the time of year, and why Open Skies calculates it instead of guessing.",
   "datePublished": "2026-12-14",
   "dateModified": "2026-12-14",
   "image": "https://openskiesapp.com/assets/og-banner.png",
