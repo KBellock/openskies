@@ -6,11 +6,11 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:18:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:25:14 +0000</lastBuildDate>
     <item>
       <title>Golden hour is not sixty minutes</title>
-      <link>https://openskiesapp.com/blog/hello-world/</link>
-      <guid isPermaLink="true">https://openskiesapp.com/blog/hello-world/</guid>
+      <link>https://openskiesapp.com/blog/golden-hour-is-not-sixty-minutes/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/golden-hour-is-not-sixty-minutes/</guid>
       <description>Golden hour is defined by the sun&#x27;s angle, not the clock — which is why its length changes with your latitude and the time of year, and why Open Skies calculates it instead of guessing.</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
     </item>
