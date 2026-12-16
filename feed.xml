@@ -6,7 +6,21 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What a Bortle class actually costs you</title>
+      <link>https://openskiesapp.com/blog/what-bortle-class-costs-you/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/what-bortle-class-costs-you/</guid>
+      <description>Bortle rates how dark a sky is, from 1 to 9. In Open Skies it caps what an astro night can score, because no weather makes a city sky dark.</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>For the Milky Way, where the moon is matters more than its phase</title>
+      <link>https://openskiesapp.com/blog/moon-altitude-matters-more-than-phase/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/moon-altitude-matters-more-than-phase/</guid>
+      <description>A full moon low on the horizon costs you less than a half moon overhead. Open Skies scores moonlight as brightness multiplied by altitude, not phase alone.</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Golden hour is not sixty minutes</title>
       <link>https://openskiesapp.com/blog/golden-hour-is-not-sixty-minutes/</link>
