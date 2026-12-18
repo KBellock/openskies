@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Wind is what ends a macro session, not light</title>
+      <link>https://openskiesapp.com/blog/wind-ends-the-macro-session/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/wind-ends-the-macro-session/</guid>
+      <description>At magnification a light breeze is motion blur you cannot shoot through. Open Skies weights gusts more heavily for macro than for any other style.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The same overcast sky is a softbox for portraits and a dead loss for landscapes</title>
       <link>https://openskiesapp.com/blog/overcast-softbox-or-flat-sky/</link>
