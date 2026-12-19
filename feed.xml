@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Rainbows have a rule, and it is about where the sun is</title>
+      <link>https://openskiesapp.com/blog/rainbows-have-a-rule/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/rainbows-have-a-rule/</guid>
+      <description>A rainbow is only possible when the sun is up but below 42 degrees, with showers about. Open Skies flags the hours when the geometry works.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Wind is what ends a macro session, not light</title>
       <link>https://openskiesapp.com/blog/wind-ends-the-macro-session/</link>
