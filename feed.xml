@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The hours around a cold front are the best wildlife window you will get</title>
+      <link>https://openskiesapp.com/blog/cold-fronts-and-wildlife/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/cold-fronts-and-wildlife/</guid>
+      <description>Falling pressure and a drop in temperature against yesterday both signal a front. Open Skies reads them together, because animals respond before it arrives.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Rainbows have a rule, and it is about where the sun is</title>
       <link>https://openskiesapp.com/blog/rainbows-have-a-rule/</link>
