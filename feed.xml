@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Street photography is the one style that scores at both ends of the day</title>
+      <link>https://openskiesapp.com/blog/street-scores-at-both-ends/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/street-scores-at-both-ends/</guid>
+      <description>Every other style is punished by hard midday sun. Street is rewarded for it — and rewarded again at blue hour, when city light balances the sky.</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The hours around a cold front are the best wildlife window you will get</title>
       <link>https://openskiesapp.com/blog/cold-fronts-and-wildlife/</link>
