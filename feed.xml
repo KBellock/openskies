@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Cloud cover is the wrong number for a sunset</title>
+      <link>https://openskiesapp.com/blog/cloud-cover-is-the-wrong-number/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/cloud-cover-is-the-wrong-number/</guid>
+      <description>Sixty percent cloud can mean a sky on fire or a flat grey lid. What decides it is which layer the cloud is in — and whether there is a gap on the horizon where the sun goes down.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Fog has a forecast, and it is the gap between two numbers</title>
       <link>https://openskiesapp.com/blog/fog-is-the-gap-between-two-numbers/</link>
