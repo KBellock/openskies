@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What a forecast can and cannot tell you about the sea</title>
+      <link>https://openskiesapp.com/blog/what-a-forecast-knows-about-the-sea/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/what-a-forecast-knows-about-the-sea/</guid>
+      <description>Wave height, swell period and wind direction decide whether a seascape works. Open Skies scores all three — and deliberately refuses to score the tide.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Cloud cover is the wrong number for a sunset</title>
       <link>https://openskiesapp.com/blog/cloud-cover-is-the-wrong-number/</link>
