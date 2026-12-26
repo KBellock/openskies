@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Snow on the ground and snow in the air are two different forecasts</title>
+      <link>https://openskiesapp.com/blog/snow-on-the-ground-and-in-the-air/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/snow-on-the-ground-and-in-the-air/</guid>
+      <description>Lying snow and falling snow do opposite things to a photograph, and the right amount of falling snow is much less than you would guess. Open Skies reads them as separate numbers.</description>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The wind at 120 metres is not the wind you feel</title>
       <link>https://openskiesapp.com/blog/the-wind-at-120-metres/</link>
