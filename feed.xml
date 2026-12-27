@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Clear air and clean air are not the same measurement</title>
+      <link>https://openskiesapp.com/blog/clear-air-and-clean-air/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/clear-air-and-clean-air/</guid>
+      <description>Surface visibility can read pristine while wildfire smoke sits overhead gutting every distant ridgeline. Open Skies reads both, and lets the right one win.</description>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Snow on the ground and snow in the air are two different forecasts</title>
       <link>https://openskiesapp.com/blog/snow-on-the-ground-and-in-the-air/</link>
