@@ -6,7 +6,14 @@
     <atom:link href="https://openskiesapp.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Field notes on light, weather and planning photographs.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The forecast that tells you not to go</title>
+      <link>https://openskiesapp.com/blog/the-forecast-that-tells-you-not-to-go/</link>
+      <guid isPermaLink="true">https://openskiesapp.com/blog/the-forecast-that-tells-you-not-to-go/</guid>
+      <description>Nine photography modes, nine different answers to a thunderstorm — because the reason it is a bad idea is different each time. A look at how Open Skies handles conditions it will not sell you.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Clear air and clean air are not the same measurement</title>
       <link>https://openskiesapp.com/blog/clear-air-and-clean-air/</link>
